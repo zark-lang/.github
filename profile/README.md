@@ -3,6 +3,7 @@ Zark is a small self-hosted systems language: C-like control, safety checks by d
 Zark is alpha. The language and the standard library can still change between releases.
 
 - [zark](https://github.com/zark-lang/zark): the compiler, standard library and tests
+- [zark-samples](https://github.com/zark-lang/zark-samples): small real programs against SQLite, zlib, libcurl, raylib and Dear ImGui
 - [Guide](https://zark-lang.github.io/zark-guide/): tour, lessons, reference and C/C++ interop
 - [Install](https://github.com/zark-lang/zark/blob/main/INSTALL.md) or take a binary from [Releases](https://github.com/zark-lang/zark/releases)
 - [Discussions](https://github.com/zark-lang/zark/discussions) for questions, [issues](https://github.com/zark-lang/zark/issues) for bugs
