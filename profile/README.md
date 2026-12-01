@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zark-lang/.github/main/profile/zark-banner.svg" alt="Zark" width="100%">
+</p>
+
 Zark is a small self-hosted systems language: C-like control, safety checks by default, and builds in a fraction of a second. The compiler is written in Zark, has its own x86-64 backend for debug builds and uses LLVM for `--release`. C and C++ headers are imported directly (`import "raylib.h" as rl;`).
 
 Zark is alpha. The language and the standard library can still change between releases.
