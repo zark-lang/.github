@@ -1,0 +1,33 @@
+name: Bug report
+description: The compiler crashes, rejects a valid program, accepts a wrong one or produces wrong code
+labels: [bug]
+body:
+  - type: textarea
+    id: program
+    attributes:
+      label: Minimal program
+      description: A few lines that show the problem.
+      render: zark
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: zark run x.zk -O
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+      description: Paste the compiler or program output as text.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      placeholder: Ubuntu 24.04 x86-64, clang 18.1, zark 0.6.0-pre.2
+    validations:
+      required: true

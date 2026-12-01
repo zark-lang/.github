@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or idea
+    url: https://github.com/zark-lang/zark/discussions
+    about: Ask how to do something, or discuss a language idea.
+  - name: Guide
+    url: https://zark-lang.github.io/zark-guide/
+    about: The tour, lessons and reference.
